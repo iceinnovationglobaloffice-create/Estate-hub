@@ -1,0 +1,12 @@
+{
+  "name": "tictactoe",
+  "displayName": "Tic Tac Toe",
+  "version": "1.0.0",
+  "description": "Tic Tac Toe Android App",
+  "main": "www/index.html",
+  "dependencies": {},
+  "devDependencies": {
+    "cordova": "^12.0.0",
+    "cordova-android": "^13.0.0"
+  }
+}
